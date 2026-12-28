@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><title>野造工场 · Morph Lab 2.0</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="world" aria-label="机械生物沙盒。拖动关节，连接骨架或肌肉。"></canvas>
+<header>
+<div class="brand"><svg viewBox="0 0 54 56"><path d="M13 13L8 2m33 11 5-11" stroke="#122f43" stroke-width="5"/><rect x="3" y="11" width="48" height="40" rx="13" fill="#ffbb24" stroke="#152c41" stroke-width="4"/><rect x="8" y="19" width="38" height="23" rx="9" fill="#152c41"/><path d="M18 27v7m17-7v7" stroke="#57ffeb" stroke-linecap="round" stroke-width="6"/></svg>
+<div>野造工场<small>MORPH LAB</small></div></div>
+<nav id="nav"></nav>
+<div class="utilities"><button id="sound" aria-label="音效" title="音效" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"><path d="M3 9h4l6-5v16l-6-5H3z"/><path id="wave" d="M16 8q4 4 0 8M19 5q7 7 0 14"/></svg></button><button id="archive">仓库</button><button id="guide" aria-label="玩法" title="玩法">?</button></div>
+</header>
+<div id="sub"></div>
+<div id="toast" aria-live="polite"></div>
+<footer></footer>
+<dialog id="modal"><button id="close" aria-label="关闭">×</button><div id="content"></div></dialog>
+<script type="module" src="./app.js"></script>
+</body></html>
